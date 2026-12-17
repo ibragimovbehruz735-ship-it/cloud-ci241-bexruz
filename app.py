@@ -1,5 +1,5 @@
 def calculate_sum(a, b):
-    return a + b
+    return a - b
 
 
 def calculate_average(numbers):
